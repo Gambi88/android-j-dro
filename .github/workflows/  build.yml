@@ -1,4 +1,4 @@
-name: Build LineageOS 23.2 Kernel + MoroSound (beyond2lte)
+https://github.com/Gambi88/android-j-dro/tree/main/.github/workflowsname: Build LineageOS 23.2 Kernel + MoroSound (beyond2lte)
 
 on:
   workflow_dispatch:
